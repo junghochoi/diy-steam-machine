@@ -30,6 +30,7 @@ if [[ $mode != files ]]; then
   "$venv/bin/python" -m unittest discover -s src/controller-switcher
 fi
 for f in systemd/*.service; do put "$f" ".config/systemd/user/${f##*/}" 644; done
+for f in systemd/*.service.d/*.conf; do put "$f" ".config/systemd/user/${f#systemd/}" 644; done
 for f in config/*/*; do put "$f" ".$f" 644; done
 for f in src/*/*.{py,js,qml,cpp,sh} src/couch-home/couch-home; do
   [[ -f $f ]] || continue

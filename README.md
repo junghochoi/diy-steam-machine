@@ -40,7 +40,15 @@ The installer adds ~/.local/bin/couch-home and a desktop entry in ~/.local/share
 - Move the pointer with the left stick and scroll with the right. ZR clicks and ZL right-clicks.
 - Press Minus and Plus together, release, then use the stick or D-pad to switch apps. B accepts and A cancels.
 - In Plasma mode, disable “Guide Button Focuses Steam” in Steam controller settings. Press Home to open the launcher. B opens a tile and A closes.
-- Capture toggles the optional keyboard. Install gamepad-osk-bin separately if needed. Its daemon can prevent automatic locking and display sleep. The installer never starts or enables it. Stop an existing daemon with `systemctl --user disable --now gamepad-osk.service`.
+- Capture toggles the optional keyboard.
+
+## Optional on-screen keyboard
+
+Install `gamepad-osk-bin` separately. The installer adds [a systemd drop-in](systemd/gamepad-osk.service.d/60-couch-console.conf) that sets `SDL_VIDEO_ALLOW_SCREENSAVER=1` for the keyboard alone. This lets the screen lock and turn off while the keyboard daemon runs. Other apps can still inhibit idle actions.
+
+The installer leaves keyboard startup up to you. To enable it after installation, run `systemctl --user enable --now gamepad-osk.service`. If the daemon was already running, restart it with `systemctl --user restart gamepad-osk.service` to pick up the setting.
+
+Verify with `systemctl --user show gamepad-osk.service -p Environment`. Look for `SDL_VIDEO_ALLOW_SCREENSAVER=1`.
 
 ## Checks and shutdown
 
