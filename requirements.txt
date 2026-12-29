@@ -1,0 +1,3 @@
+evdev==2.0.0
+joymote==0.0.4
+pyudev==0.24.5

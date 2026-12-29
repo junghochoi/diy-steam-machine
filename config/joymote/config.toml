@@ -1,0 +1,34 @@
+[general]
+log = "info"
+
+[pro_controller.key]
+# Xbox-style physical positions: Nintendo B (bottom) confirms, A (right) backs out.
+b = "key:KEY_ENTER"
+a = "key:KEY_ESC"
+x = "key:KEY_BACKSPACE"
+y = "key:KEY_SPACE"
+up = "key:KEY_UP"
+down = "key:KEY_DOWN"
+left = "key:KEY_LEFT"
+right = "key:KEY_RIGHT"
+zr = "key:BTN_LEFT"
+zl = "key:BTN_RIGHT"
+l = "key:KEY_PAGEUP"
+r = "key:KEY_PAGEDOWN"
+plus = "key:KEY_TAB"
+minus = "key:KEY_BACK"
+# Home is handled independently by couch-home.service.
+left_analog_press = "key:BTN_LEFT"
+right_analog_press = "key:BTN_MIDDLE"
+
+# Capture is handled by controller-switcher, including inside games.
+
+[pro_controller.analog]
+left_analog = "cursor"
+right_analog = "scroll"
+
+[pro_controller.options]
+cursor_speed = 0.5
+scroll_speed = 0.7
+left_analog_idle_range = 1.0
+right_analog_idle_range = 1.0

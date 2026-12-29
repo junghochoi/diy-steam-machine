@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Couch Home
+Comment=Watch, browse, and play from the couch
+Exec="@HOME@/.local/share/couch-home/couch-home"
+Icon=applications-games
+Terminal=false
+Categories=Utility;
+StartupNotify=true
+StartupWMClass=org.local.CouchHome

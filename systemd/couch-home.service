@@ -1,0 +1,15 @@
+[Unit]
+Description=Couch Home native controller launcher
+PartOf=graphical-session.target
+After=graphical-session.target joymote-focus.service
+Wants=joymote-focus.service
+
+[Service]
+ExecStart=%h/.local/share/couch-home/couch-home
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=5
+Environment=QT_FORCE_STDERR_LOGGING=1
+
+[Install]
+WantedBy=graphical-session.target

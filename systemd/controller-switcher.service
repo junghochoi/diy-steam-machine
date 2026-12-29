@@ -1,0 +1,13 @@
+[Unit]
+Description=Pro Controller app switcher
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+ExecStart=%h/.local/share/joymote-venv/bin/python %h/.local/share/controller-switcher/switcher.py
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=5
+
+[Install]
+WantedBy=graphical-session.target

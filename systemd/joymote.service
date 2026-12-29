@@ -1,0 +1,14 @@
+[Unit]
+Description=Joymote controller desktop input
+PartOf=graphical-session.target
+After=graphical-session.target
+StartLimitIntervalSec=60
+StartLimitBurst=3
+
+[Service]
+ExecStart=%h/.local/share/joymote-venv/bin/joymote
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target

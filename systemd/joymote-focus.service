@@ -1,0 +1,15 @@
+[Unit]
+Description=Pause Joymote while a Steam game window is focused
+PartOf=graphical-session.target
+After=graphical-session.target joymote.service
+
+[Service]
+Type=dbus
+BusName=org.local.JoymoteFocus
+ExecStart=/usr/bin/python %h/.local/share/joymote-focus/watcher.py
+ExecStopPost=/usr/bin/python %h/.local/share/joymote-focus/watcher.py --restore
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target

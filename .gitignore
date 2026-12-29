@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+src/couch-home/couch-home
+*.new
+*.moc
+preview.png

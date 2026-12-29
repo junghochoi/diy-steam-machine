@@ -1,0 +1,40 @@
+[
+  {
+    "title": "YouTube",
+    "subtitle": "Open app or browser",
+    "color": "#9c3f3b",
+    "symbol": "▶",
+    "kind": "app",
+    "desktop": "chrome-agimnkijcaahngcdmfeangaknmldooml-Default.desktop",
+    "console": true,
+    "url": "https://www.youtube.com/"
+  },
+  {
+    "title": "Browser",
+    "subtitle": "Open in desktop mode",
+    "url": "https://www.google.com/",
+    "color": "#35685e",
+    "symbol": "◎",
+    "kind": "app",
+    "console": false
+  },
+  {
+    "title": "YouTube Music",
+    "subtitle": "Open app or browser",
+    "color": "#785975",
+    "symbol": "♫",
+    "kind": "app",
+    "desktop": "chrome-cinhimbnkkaeohfgghhklpknlkffjgod-Default.desktop",
+    "console": true,
+    "url": "https://music.youtube.com/"
+  },
+  {
+    "title": "Steam",
+    "subtitle": "Desktop library & settings",
+    "url": "steam://open/games",
+    "color": "#344e70",
+    "symbol": "✦",
+    "kind": "app",
+    "console": false
+  }
+]
